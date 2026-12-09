@@ -11,7 +11,17 @@ Each character has a special ability. The Detective inspects suspects and carrie
 Features:
 
 -Play online with friends using a room code, or practice against bots who chat, accuse and lie.
+
+
 -Four modes: Classic, Hide and Seek, No Meetings and Task Race.
+
+
 -Seven maps with weather, thunder, footsteps and lighting.
+
+
 -A wardrobe of unlockable outfits, trophies and a monthly leaderboard.
+
+
 -Works on computers and phones, with keyboard or touch controls.
+
+
