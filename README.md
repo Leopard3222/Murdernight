@@ -14,6 +14,3 @@ Every character has an ability: the Detective inspects suspects and carries a on
 - Seven maps with weather, thunder, footsteps and lighting
 - Unlockable wardrobe, trophies and a monthly leaderboard (sign in with Google to save wins)
 - Works on computers and phones, with keyboard or touch controls
-
-## How it's built
-One self-contained `index.html`. Online rooms run on Firebase Realtime Database, the leaderboard on Cloud Firestore, and sign-in on Firebase Authentication (anonymous guests plus optional Google). Security rules are in `database.rules.json` and `firestore.rules`.
