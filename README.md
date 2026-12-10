@@ -115,10 +115,5 @@ On phones and tablets you get an on-screen joystick and buttons instead. The gam
 
 Murscape is a single `index.html` file with no game engine, made with HTML, CSS and JavaScript, and everything drawn on a canvas.
 
-- **Online play:** Firebase Realtime Database
-- **Leaderboard, coins and moderation:** Cloud Firestore
-- **Sign-in:** Firebase Authentication (play as a guest, or sign in with Google)
-- **Security:** server-side Firebase Security Rules check every result, coin and purchase
-- **Hosting:** GitHub Pages
 
-Made with Claude.
+**Made with Claude.**
