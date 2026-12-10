@@ -2,7 +2,7 @@
 
 **A cozy-creepy pixel-art murder mystery you play in your browser.** Up to 12 guests are invited somewhere strange for the night, and one of them is a murderer. Explore, finish your tasks, watch each other closely, and vote out the killer before it's too late. Or be the killer, and lie your way to the end.
 
-**▶ Play free:** https://leopard3222.github.io/Murscape/
+**▶ Play free:** https://leopard3222.github.io/Murdernight/
 
 No download or account needed. Play online with friends using a room code, or practice on your own against bots.
 
