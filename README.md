@@ -78,6 +78,8 @@ Sign in with Google to save your progress. Your wins go on the **monthly** and *
 
 Not enough friends online? Fill the room with bots. They walk the map, do tasks, report bodies, accuse each other and **chat like real players**, reacting to what's said and what they've seen. They even lie when they're the murderer. You can choose Easy, Normal or Hard bots.
 
+-**The bots are still not perfected to interact as you expect them to**
+
 ## Fair play
 
 Murscape takes cheating seriously:
