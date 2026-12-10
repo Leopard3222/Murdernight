@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Murscape Admin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22 shape-rendering=%22crispEdges%22%3E%3Cpath d=%22M2 0h12v1h1v1h1v12h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z%22 fill=%22%234a2a68%22/%3E%3Cpath d=%22M2 1h12v1h1v12h-1v1H2v-1H1V2h1z%22 fill=%22%231c0f2e%22/%3E%3Crect x=%222%22 y=%222%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%222%22 y=%223%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%222%22 y=%224%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%222%22 y=%2213%22 width=%221%22 height=%221%22 fill=%22%23e8a33a%22/%3E%3Crect x=%223%22 y=%221%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%223%22 y=%222%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%223%22 y=%223%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%223%22 y=%224%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%223%22 y=%225%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%223%22 y=%2212%22 width=%221%22 height=%221%22 fill=%22%237a4420%22/%3E%3Crect x=%224%22 y=%221%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%224%22 y=%225%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%224%22 y=%227%22 width=%221%22 height=%221%22 fill=%22%23e8a33a%22/%3E%3Crect x=%224%22 y=%2211%22 width=%221%22 height=%221%22 fill=%22%237a4420%22/%3E%3Crect x=%225%22 y=%225%22 width=%221%22 height=%221%22 fill=%22%23f3c15a%22/%3E%3Crect x=%225%22 y=%228%22 width=%221%22 height=%221%22 fill=%22%23e8a33a%22/%3E%3Crect x=%225%22 y=%2210%22 width=%221%22 height=%221%22 fill=%22%237a4420%22/%3E%3Crect x=%226%22 y=%229%22 width=%221%22 height=%221%22 fill=%22%23e8a33a%22/%3E%3Crect x=%227%22 y=%228%22 width=%221%22 height=%221%22 fill=%22%23eef2f8%22/%3E%3Crect x=%227%22 y=%229%22 width=%221%22 height=%221%22 fill=%22%239aa6ba%22/%3E%3Crect x=%227%22 y=%2210%22 width=%221%22 height=%221%22 fill=%22%23e8a33a%22/%3E%3Crect x=%228%22 y=%227%22 width=%221%22 height=%221%22 fill=%22%23eef2f8%22/%3E%3Crect x=%228%22 y=%228%22 width=%221%22 height=%221%22 fill=%22%239aa6ba%22/%3E%3Crect x=%228%22 y=%2211%22 width=%221%22 height=%221%22 fill=%22%23e8a33a%22/%3E%3Crect x=%229%22 y=%226%22 width=%221%22 height=%221%22 fill=%22%23eef2f8%22/%3E%3Crect x=%229%22 y=%227%22 width=%221%22 height=%221%22 fill=%22%239aa6ba%22/%3E%3Crect x=%2210%22 y=%225%22 width=%221%22 height=%221%22 fill=%22%23eef2f8%22/%3E%3Crect x=%2210%22 y=%226%22 width=%221%22 height=%221%22 fill=%22%239aa6ba%22/%3E%3Crect x=%2211%22 y=%224%22 width=%221%22 height=%221%22 fill=%22%23eef2f8%22/%3E%3Crect x=%2211%22 y=%225%22 width=%221%22 height=%221%22 fill=%22%239aa6ba%22/%3E%3Crect x=%2212%22 y=%223%22 width=%221%22 height=%221%22 fill=%22%238a0a1e%22/%3E%3Crect x=%2212%22 y=%224%22 width=%221%22 height=%221%22 fill=%22%239aa6ba%22/%3E%3Crect x=%2213%22 y=%222%22 width=%221%22 height=%221%22 fill=%22%23d0142e%22/%3E%3Crect x=%2213%22 y=%223%22 width=%221%22 height=%221%22 fill=%22%23d0142e%22/%3E%3Crect x=%2213%22 y=%225%22 width=%221%22 height=%221%22 fill=%22%23d0142e%22/%3E%3Crect x=%2213%22 y=%226%22 width=%221%22 height=%221%22 fill=%22%238a0a1e%22/%3E%3C/svg%3E">
+<style>
+:root{--bg:#120a1c;--panel:#1c1029;--line:#3a2552;--ink:#efe6ff;--dim:#a796c2;--gold:#f3c15a;--red:#ff5a6e;--green:#6be39a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 20px;border-bottom:2px solid var(--line);background:#0d0715}
+header h1{margin:0;font-size:20px;letter-spacing:.5px}header h1 span{color:var(--red)}
+#who{margin-left:auto;color:var(--dim);font-size:13px}
+main{max-width:1150px;margin:0 auto;padding:18px 20px 60px}
+button,select,input{font:inherit;color:inherit}
+button{background:#2b1a40;border:2px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--gold)}button:disabled{opacity:.5;cursor:default}
+button.go{background:#2d5a3c;border-color:#3f8a57}button.bad{background:#5a1f2a;border-color:#8a3040}
+input,select{background:#0d0715;border:2px solid var(--line);border-radius:6px;padding:6px 8px;min-width:0}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.card{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:16px;margin:0 0 16px}
+.card h2{margin:0 0 10px;font-size:16px}.card h3{margin:14px 0 8px;font-size:14px;color:var(--gold)}
+.tabs{display:flex;gap:6px;margin:0 0 14px;flex-wrap:wrap}.tabs button[aria-selected=true]{border-color:var(--gold);color:var(--gold)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--dim);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+tr.click{cursor:pointer}tr.click:hover td{background:#25153a}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.uid{font:12px ui-monospace,monospace;color:var(--dim);word-break:break-all}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);color:var(--dim);margin-left:4px}
+.tag.ban{border-color:var(--red);color:var(--red)}.tag.g{border-color:#4a7bd0;color:#9cc0ff}
+.note{color:var(--dim);font-size:13px;margin:6px 0 0}
+.msg{padding:10px 12px;border-radius:8px;margin:0 0 14px;border:2px solid var(--line)}
+.msg.ok{border-color:#3f8a57;background:#12301d}.msg.err{border-color:#8a3040;background:#33101a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.items label{display:flex;gap:6px;align-items:center;font-size:14px;background:#0d0715;border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}.stats label{display:grid;gap:2px;font-size:12px;color:var(--dim)}
+.big{font-size:26px;font-weight:700;color:var(--gold);display:flex;align-items:center;gap:10px}.coin{display:inline-block;width:32px;height:32px;background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAAAQCAYAAADeWHeIAAACg0lEQVR4nO1ZMUsjQRR+BlkWsZSIFoGIhIWEsKXc2Z0sNjYiIvcHDhWsxNIfYCko+AeOI4XNwRWHwjV39SERgkUCNgfhShHZZi2SGWd33+y+ebNGMPlgi0zyfd98b15m2VmACbSol52oXnait57Ha2IKG9SFvu2H6O8pXFs+havTMOGqGu3LJfjd6sCXb87I/G3zm9Z/GhO4PgpRgU8nTpQ1kSwuhS9wsRPCciXGy6NoNThcicYBQGuPRbXx5+bn1L+ECTw+AHpdH4WZHaYiyaUG2P8wCK9yv+/RfQVu7um+rwGOf5H5qfWXDSC2PPHjhdqcvKrbn6WorgkEf37Fg8eHND+vgeplJ7rYCWH30IP5FS82BwB686k6C7U5aP/aMi6eRPvUmML1t83PrX9JJfeuOtJYwPUDgMVVOYYJCT4AQO+qo+VTdxFVw/UDyWVhcZVJLAgMf9P8NvUvJcUw8tOP49R3FCT5ebi5RwYZBVR1qN5FgutfVH4BSv1TDWBCzoUhv1mJf3b9gOWf1Bk1uP5F5Zcg1B9tANcPACz/PbaTd/0Anv7+ZPNByfFWsPG3zU+tf6oB5OLbmjP46BbIgNCxbaBR+xeV36T+qXOAXuur9l7/7+4/SZRbeHULtFm893ALsMlvwi3B8ISosdmF6trg8QNbaDE2Mzs4mFAPFAQfAKC65mn5GBdDUkNwxwWm+W3qH1uI5OMgNrHGZle7gMnHERMuKAchu4deir9xTj+OFTrrvhkPy8I9Cub42+bn1D92Cxh2UtS+9FCDvAVMGprith9Onf1xomarAx+3X/gmvgLNynAO513jeRQBjn+R+an1n7wMytAYh5dBE2RgHF4HPwPZnSvIcRqyZQAAAABJRU5ErkJggg==) 0 0/256px 32px no-repeat;image-rendering:pixelated;margin:0 3px 0 1px;animation:coinspin .9s steps(8) infinite}@keyframes coinspin{to{background-position:-256px 0}}@media (prefers-reduced-motion:reduce){.coin{animation:none}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><h1>Murscape <span>Admin</span></h1><div id="who">Not signed in</div><button id="signin" class="go">Sign in with Google</button><button id="signout" hidden>Sign out</button></header>
+<main>
+  <div id="flash" class="msg" role="status" hidden></div>
+  <div id="gate" class="card"><h2>Admin only</h2><p>Sign in with an admin's Google account. Anyone else who opens this page can't see or change anything: Firebase refuses them.</p></div>
+  <div id="app" hidden>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="players" aria-selected="true">Players</button>
+      <button role="tab" data-tab="rooms" aria-selected="false">Live games</button>
+      <button role="tab" data-tab="reports" aria-selected="false">Reports <span id="rcount"></span></button>
+      <button role="tab" data-tab="bans" aria-selected="false">Bans</button>
+      <button role="tab" data-tab="admins" aria-selected="false" hidden id="admTab">Admins</button>
+    </div>
+    <section id="t-players" class="card">
+      <div class="row"><input id="q" placeholder="Search by name or ID" style="flex:1 1 260px"><button id="reload">Refresh</button></div>
+      <p class="note">Everyone who has signed in with Google in the game. Click a player to give coins, unlock items, edit stats, ban or message them. Guests show up under Live games while they're playing.</p>
+      <table><thead><tr><th>Player</th><th class="n">Coins</th><th class="n">Wins</th><th class="n">Games</th><th>Joined</th><th>Last seen</th><th>Status</th></tr></thead><tbody id="plist"></tbody></table>
+    </section>
+    <section id="t-rooms" class="card" hidden>
+      <h2>Live games</h2><p class="note">Updates by itself. Players who haven't been seen for 90 seconds have left.</p><div id="rlist"></div>
+    </section>
+    <section id="t-reports" class="card" hidden>
+      <h2>Cheat reports</h2><p class="note">Sent automatically by the host's game when a player makes impossible moves: teleporting, running through walls, killing or doing tasks from across the map. One report per player per game; the number is how many times it happened. Check before banning: a very bad connection can occasionally look like a speed hack.</p>
+      <table><thead><tr><th>Player</th><th>What happened</th><th class="n">Times</th><th>When</th><th></th></tr></thead><tbody id="rlist2"></tbody></table>
+    </section>
+    <section id="t-bans" class="card" hidden>
+      <h2>Bans</h2><table><thead><tr><th>Player</th><th>Until</th><th>Reason</th><th></th></tr></thead><tbody id="blist"></tbody></table>
+    </section>
+    <section id="t-admins" class="card" hidden>
+      <h2>Admins</h2><p class="note">Only root admins see this tab. Root admins are set in the security rules and can't be removed here.</p>
+      <div class="row" style="margin:12px 0"><input id="anew" type="email" placeholder="their.google.email@gmail.com" style="flex:1 1 260px" aria-label="New admin's Google email"><button id="aadd" class="go">Add admin</button></div>
+      <table><thead><tr><th>Admin</th><th>Added</th><th></th></tr></thead><tbody id="alist"></tbody></table>
+      <p class="note">Removing an admin takes effect immediately: their admin panel signs them out and Firebase stops accepting their changes.</p>
+    </section>
+    <section id="detail" hidden>
+      <div class="card"><div class="row"><button id="back">← Back</button><h2 id="dname" style="margin:0 0 0 6px"></h2><span id="dtags"></span></div><p class="uid" id="duid"></p></div>
+      <div class="grid">
+        <div class="card"><h2>Coins</h2><div class="big" id="dcoins">0</div>
+          <div class="row" style="margin-top:8px"><input id="camt" type="number" min="0" max="100000" value="100" style="width:110px" aria-label="Amount of coins"><button id="cgive" class="go">Give</button><button id="ctake">Take</button><button id="cset">Set to</button></div>
+          <h3>Wardrobe items they own</h3><div class="items" id="ditems"></div><div class="row" style="margin-top:8px"><button id="isave" class="go">Save items</button><button id="iall">Unlock all</button></div>
+          <p class="note">Items they unlock by playing still unlock on their own. These are extra.</p></div>
+        <div class="card"><h2>Leaderboard stats</h2><div class="stats" id="dstats"></div>
+          <div class="row" style="margin-top:10px"><button id="ssave" class="go">Save stats</button><button id="sdel" class="bad">Remove from leaderboard</button></div>
+          <p class="note">Trophies come from these numbers, so changing wins can give or take trophies.</p></div>
+        <div class="card"><h2>Ban</h2><p id="dban" class="note"></p>
+          <div class="row"><select id="blen" aria-label="Ban length"><option value="600000">10 minutes (kick)</option><option value="3600000">1 hour</option><option value="86400000">1 day</option><option value="604800000">7 days</option><option value="2592000000">30 days</option><option value="perm">Permanent</option></select>
+          <input id="bwhy" maxlength="200" placeholder="Reason (they'll see this)" style="flex:1 1 180px"></div>
+          <div class="row" style="margin-top:8px"><button id="bdo" class="bad">Ban</button><button id="bundo">Unban</button></div>
+          <p class="note">A ban removes them from any game they're in and blocks online play, leaderboard results and coins. They can still play solo with bots.</p></div>
+        <div class="card"><h2>Send a message</h2><textarea id="mtxt" maxlength="300" rows="3" style="width:100%;background:#0d0715;border:2px solid var(--line);border-radius:6px;color:inherit;font:inherit;padding:8px" placeholder="Shows up as a pop-up the next time they have the game open"></textarea>
+          <div class="row" style="margin-top:8px"><button id="msend" class="go">Send</button></div></div>
+      </div>
+    </section>
+  </div>
+</main>
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+import {getAuth,onAuthStateChanged,GoogleAuthProvider,signInWithPopup,signOut} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+import {getFirestore,doc,getDoc,setDoc,deleteDoc,collection,getDocs,query,orderBy,limit,serverTimestamp,Timestamp,onSnapshot} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+import {getDatabase,ref,onValue,set as rset,remove as rremove,get as rget} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js';
+
+const firebaseConfig={"apiKey": "AIzaSyBK5xC-DQ8n53pC_HigF9nzBbWqpJOY25Y", "authDomain": "murder-mystery-a4dfc.firebaseapp.com", "projectId": "murder-mystery-a4dfc", "storageBucket": "murder-mystery-a4dfc.firebasestorage.app", "messagingSenderId": "375147115905", "appId": "1:375147115905:web:c1ad776bbf548519afa480", "databaseURL": "https://murder-mystery-a4dfc-default-rtdb.firebaseio.com"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),fs=getFirestore(app),db=getDatabase(app);
+const $=id=>document.getElementById(id);
+const ITEMS=[["hat1", "Party hat", 50], ["hat4", "Chef hat", 150], ["hat5", "Halo", 200], ["hat6", "Devil horns", 300], ["hat7", "Crown", 600], ["coat3", "Royal blue coat", 75], ["coat4", "Plum coat", 150], ["coat5", "Snow white coat", 250], ["coat6", "Midnight coat", 400], ["coat7", "Gold coat", 500], ["pet1", "Black cat", 75], ["pet2", "Frog", 200], ["pet3", "Little ghost", 200], ["pet4", "Raven", 300], ["pet5", "Bat", 350]];               // [key, name, price] for every wardrobe item sold in the shop
+const STATS=[['w','Wins'],['g','Games'],['mw','Wins as murderer'],['iw','Wins as guest'],['tk','Tasks'],['sv','Survived'],['k','Kills'],['bs','Best streak'],['sw','Season wins'],['sg','Season games']];
+const PERM=4102444800000;            // "permanent" = the year 2100
+let P={},S={},W={},B={},PL={},RP={},ROOMS={},A={},cur=null,stopRooms=null,stopMe=null,amRoot=false;
+const ekey=e=>e.replace(/\./g,',');
+
+const el=(t,cls,txt)=>{const e=document.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=String(txt);return e};
+const ms=t=>t&&typeof t.toMillis==='function'?t.toMillis():+t||0;
+const when=t=>t>=PERM-1000?'Permanent':new Date(t).toLocaleString();
+const nameOf=u=>(S[u]&&S[u].n)||(W[u]&&W[u].n)||(PL[u]&&PL[u].n)||(B[u]&&B[u].n)||liveName(u)||'Unknown player';
+const day=t=>{const m=ms(t);return m?new Date(m).toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'}):'—'};
+const ago=t=>{const m=ms(t);if(!m)return '—';const s=(Date.now()-m)/1000;return s<120?'just now':s<3600?Math.round(s/60)+' min ago':s<86400?Math.round(s/3600)+' h ago':Math.round(s/86400)+' days ago'};
+const isBanned=u=>B[u]&&ms(B[u].until)>Date.now();
+function flash(t,ok=true){const f=$('flash');f.hidden=false;f.className='msg '+(ok?'ok':'err');f.textContent=t;clearTimeout(flash.t);flash.t=setTimeout(()=>f.hidden=true,6000)}
+const fail=e=>flash((e&&e.code==='permission-denied')||/PERMISSION/i.test(String(e&&e.message))?"Firebase refused that. Check that your email is in both rule files and that you published them.":'Something went wrong: '+(e&&e.message||e),false);
+
+/* ---- sign in: the rules decide who's an admin; this page just asks ---- */
+const SIGNERR={
+ 'auth/popup-blocked':'Your browser blocked the sign-in window. Allow pop-ups for this site and try again.',
+ 'auth/popup-closed-by-user':'The sign-in window was closed before you finished.',
+ 'auth/cancelled-popup-request':'Another sign-in window was already open. Try again.',
+ 'auth/unauthorized-domain':`This website (${location.hostname||'a file on your computer'}) isn't allowed to sign in yet. In Firebase: Authentication → Settings → Authorized domains → Add domain.`,
+ 'auth/operation-not-allowed':'Google sign-in is turned off. In Firebase: Authentication → Sign-in method → turn on Google.',
+ 'auth/operation-not-supported-in-this-environment':'Sign-in can\'t run from a file opened on your computer. Open the page from your website (https://…) instead.',
+ 'auth/network-request-failed':'Couldn\'t reach Google. Check your internet connection.'};
+function signErr(e){const c=(e&&e.code)||'';if(/referer|referrer|api-key|API_KEY/i.test(c+' '+(e&&e.message)))return `Your API key restriction is blocking this page (${location.origin}). Add it to the key's allowed websites in Google Cloud.`;return (SIGNERR[c]||"Sign-in didn't finish.")+(c?` (error: ${c})`:'')}
+$('signin').onclick=()=>{if(location.protocol==='file:')return flash(SIGNERR['auth/operation-not-supported-in-this-environment'],false);signInWithPopup(auth,new GoogleAuthProvider()).catch(e=>flash(signErr(e),false))};
+$('signout').onclick=()=>signOut(auth);
+onAuthStateChanged(auth,async u=>{$('signin').hidden=!!(u&&!u.isAnonymous);$('signout').hidden=!(u&&!u.isAnonymous);$('app').hidden=true;$('gate').hidden=false;if(stopRooms){stopRooms();stopRooms=null}if(stopMe){stopMe();stopMe=null}amRoot=false;$('admTab').hidden=true;
+ if(!u||u.isAnonymous){$('who').textContent='Not signed in';return}
+ $('who').textContent='Signed in as '+(u.email||u.displayName||'you');
+ try{await getDoc(doc(fs,'admin','check'))}catch(e){$('gate').querySelector('p').textContent=`${u.email} isn't an admin account. Sign out and sign in with an admin's Google account. A root admin can add you in the Admins tab.`;return}
+ try{await getDoc(doc(fs,'rootcheck','x'));amRoot=true}catch(e){amRoot=false}
+ $('admTab').hidden=!amRoot;$('who').textContent=`Signed in as ${u.email} · ${amRoot?'root admin':'admin'}`;
+ if(!amRoot){const me=String(u.email||'').toLowerCase();stopMe=onSnapshot(doc(fs,'admins',me),s=>{if(!s.exists())kickedOut()},()=>kickedOut())}
+ $('gate').hidden=true;$('app').hidden=false;loadAll();watchRooms();if(amRoot)loadAdmins()});
+function kickedOut(){if(stopMe){stopMe();stopMe=null}$('app').hidden=true;$('gate').hidden=false;$('gate').querySelector('p').textContent='A root admin removed your admin access.';signOut(auth).then(()=>{$('gate').querySelector('p').textContent='A root admin removed your admin access.'}).catch(()=>{})}
+async function loadAdmins(){try{const sn=await getDocs(collection(fs,'admins'));A={};sn.forEach(d=>A[d.id]=d.data());renderAdmins()}catch(e){fail(e)}}
+function renderAdmins(){const tb=$('alist');tb.textContent='';const ids=Object.keys(A).sort();
+ if(!ids.length){const tr=el('tr'),td=el('td','note','No other admins yet.');td.colSpan=3;tr.append(td);tb.append(tr);return}
+ for(const e of ids){const tr=el('tr'),c=el('td');c.style.textAlign='right';const x=el('button','bad','Remove');x.onclick=()=>removeAdmin(e);c.append(x);
+  tr.append(el('td','',e),el('td','',A[e].at&&A[e].at.toMillis?new Date(A[e].at.toMillis()).toLocaleString():''),c);tb.append(tr)}}
+$('aadd').onclick=async()=>{const e=$('anew').value.trim().toLowerCase();if(!/^[^\s@\/]+@[^\s@\/]+\.[^\s@\/]+$/.test(e))return flash('Type a full Google email address.',false);
+ try{await setDoc(doc(fs,'admins',e),{by:auth.currentUser.email,at:serverTimestamp()});await rset(ref(db,'admins/'+ekey(e)),true);$('anew').value='';flash(`${e} is now an admin. They can sign in to this page with that Google account.`);loadAdmins()}catch(err){fail(err)}};
+async function removeAdmin(e){if(!confirm(`Remove ${e} from the admin panel? They're signed out right away.`))return;
+ try{await deleteDoc(doc(fs,'admins',e));await rremove(ref(db,'admins/'+ekey(e)));flash(`${e} is no longer an admin.`);loadAdmins()}catch(err){fail(err)}}
+
+/* ---- data ---- */
+async function loadAll(){try{
+  const [sc,wa,ba,pl]=await Promise.all([getDocs(query(collection(fs,'scores'),orderBy('w','desc'),limit(1000))),getDocs(collection(fs,'wallets')),getDocs(collection(fs,'bans')),getDocs(collection(fs,'players')).catch(()=>({forEach(){}}))]);
+  RP={};try{const rs=await getDocs(collection(fs,'reports'));rs.forEach(d=>RP[d.id]=d.data())}catch(e){}renderReports();
+  S={};W={};B={};PL={};sc.forEach(d=>S[d.id]=d.data());wa.forEach(d=>W[d.id]=d.data());ba.forEach(d=>B[d.id]=d.data());pl.forEach(d=>PL[d.id]=d.data());
+  P={};for(const u of [...Object.keys(PL),...Object.keys(S),...Object.keys(W),...Object.keys(B)])P[u]=1;renderPlayers();renderBans();if(cur)renderDetail()}catch(e){fail(e)}}
+function watchRooms(){stopRooms=onValue(ref(db,'rooms'),s=>{ROOMS=s.val()||{};renderRooms()},e=>fail(e))}
+function livePlayers(){const out=[],now=Date.now();for(const r in ROOMS){const p=(ROOMS[r]||{}).p||{};for(const peer in p){const v=p[peer]||{};if(typeof v._t==='number'&&now-v._t>90000)continue;let n='';try{n=JSON.parse(v.n||'""')}catch(e){}out.push({room:r,peer,uid:v._u||'',n:String(n||'?').slice(0,20)})}}return out}
+const liveName=u=>{const p=livePlayers().find(x=>x.uid===u);return p?p.n:''};
+
+/* ---- lists ---- */
+const reportsOf=u=>Object.values(RP).filter(r=>r.about===u);
+function tags(u){const s=el('span');if(S[u]||W[u]||PL[u])s.append(el('span','tag g','Google'));const n=reportsOf(u).length;if(n)s.append(el('span','tag ban',`Reported ${n}×`));if(isBanned(u))s.append(el('span','tag ban','Banned'));return s}
+function renderReports(){const tb=$('rlist2');tb.textContent='';const ids=Object.keys(RP).sort((a,b)=>ms(RP[b].t)-ms(RP[a].t));$('rcount').textContent=ids.length?`(${ids.length})`:'';
+ if(!ids.length){const tr=el('tr'),td=el('td','note','No reports. Nobody has been caught cheating.');td.colSpan=5;tr.append(td);tb.append(tr);return}
+ for(const id of ids){const r=RP[id],tr=el('tr'),a=el('td');a.append(el('div','',r.name||nameOf(r.about)),el('div','uid',r.about));const c=el('td');c.style.textAlign='right';
+  const o=el('button','','Open');o.onclick=()=>openPlayer(r.about);const x=el('button','','Dismiss');x.onclick=async()=>{try{await deleteDoc(doc(fs,'reports',id));delete RP[id];renderReports();renderPlayers()}catch(e){fail(e)}};c.append(o,' ',x);
+  tr.append(a,el('td','',r.why||''),el('td','n',r.n|0),el('td','',ago(r.t)),c);tb.append(tr)}}
+function renderPlayers(){const q=$('q').value.trim().toLowerCase(),tb=$('plist');tb.textContent='';
+ const rows=Object.keys(P).filter(u=>!q||u.toLowerCase().includes(q)||nameOf(u).toLowerCase().includes(q)).sort((a,b)=>((S[b]||{}).w|0)-((S[a]||{}).w|0));
+ if(!rows.length){const tr=el('tr'),td=el('td','note',q?'No players match.':'No players yet. Players show up here once they sign in with Google in the game.');td.colSpan=7;tr.append(td);
+  if(q.length>=10&&/^[A-Za-z0-9]+$/.test(q)){const o=el('button','',' Open player ID '+q);o.style.marginLeft='8px';o.onclick=()=>openPlayer(q);td.append(o)}tb.append(tr);return}
+ for(const u of rows.slice(0,300)){const tr=el('tr','click'),td=el('td');td.append(el('div','',nameOf(u)),el('div','uid',u));
+  tr.append(td,el('td','n',(W[u]||{}).c|0),el('td','n',(S[u]||{}).w|0),el('td','n',(S[u]||{}).g|0),el('td','',day((PL[u]||{}).joined)),el('td','',ago((PL[u]||{}).seen)));const st=el('td');st.append(tags(u));tr.append(st);tr.onclick=()=>openPlayer(u);tb.append(tr)}}
+function renderRooms(){const box=$('rlist');box.textContent='';const live=livePlayers(),by={};for(const p of live)(by[p.room]=by[p.room]||[]).push(p);
+ const ids=Object.keys(by);if(!ids.length){box.append(el('p','note','No one is playing online right now.'));return}
+ for(const r of ids){const h=el('h3','',`Game ${r.replace(/^mm-/,'').toUpperCase()} · ${by[r].length} player${by[r].length===1?'':'s'}`);const t=el('table'),tb=el('tbody');
+  for(const p of by[r]){const tr=el('tr'),a=el('td');a.append(el('div','',p.n),el('div','uid',p.uid||'(no ID)'));const b=el('td');b.append(tags(p.uid));const c=el('td');c.style.textAlign='right';
+   const o=el('button','','Open');o.onclick=()=>openPlayer(p.uid);const k=el('button','bad','Kick');k.onclick=()=>banUser(p.uid,600000,'Kicked by the admin.',p.n);if(!p.uid)o.disabled=k.disabled=true;c.append(o,' ',k);tr.append(a,b,c);tb.append(tr)}
+  t.append(tb);box.append(h,t)}}
+function renderBans(){const tb=$('blist');tb.textContent='';const ids=Object.keys(B).filter(isBanned);
+ if(!ids.length){const tr=el('tr'),td=el('td','note','No active bans.');td.colSpan=4;tr.append(td);tb.append(tr);return}
+ for(const u of ids){const tr=el('tr'),a=el('td');a.append(el('div','',nameOf(u)),el('div','uid',u));const c=el('td');const x=el('button','','Unban');x.onclick=()=>unbanUser(u);const o=el('button','','Open');o.onclick=()=>openPlayer(u);c.append(o,' ',x);
+  tr.append(a,el('td','',when(ms(B[u].until))),el('td','',B[u].why||''),c);tb.append(tr)}}
+
+/* ---- one player ---- */
+function openPlayer(u){if(!u)return;cur=u;for(const s of ['t-players','t-rooms','t-reports','t-bans','t-admins'])$(s).hidden=true;document.querySelector('.tabs').hidden=true;$('detail').hidden=false;renderDetail();scrollTo(0,0)}
+$('back').onclick=()=>{cur=null;$('detail').hidden=true;document.querySelector('.tabs').hidden=false;showTab(showTab.cur||'players')};
+function renderDetail(){const u=cur;$('dname').textContent=nameOf(u);$('duid').textContent=`Player ID: ${u}  ·  Joined ${day((PL[u]||{}).joined)}  ·  Last seen ${ago((PL[u]||{}).seen)}`;const t=$('dtags');t.textContent='';t.append(tags(u));
+ if(!S[u]&&!W[u])t.append(el('span','tag','Guest'));
+ const w=W[u]||{};$('dcoins').textContent='';$('dcoins').append(el('i','coin'),(w.c|0)+' coins');const own=w.own||{},box=$('ditems');box.textContent='';
+ for(const [k,n,pr] of ITEMS){const l=el('label'),c=el('input');c.type='checkbox';c.value=k;c.checked=own[k]===true;l.append(c,`${n} (${pr})`);box.append(l)}
+ const st=$('dstats');st.textContent='';const s=S[u]||{};for(const [k,n] of STATS){const l=el('label','',n),i=el('input');i.type='number';i.min=0;i.max=100000;i.value=s[k]|0;i.dataset.k=k;l.append(i);st.append(l)}
+ $('dban').textContent=isBanned(u)?`Banned until ${when(ms(B[u].until))}.${B[u].why?' Reason: '+B[u].why:''}`:'Not banned.'}
+
+async function writeWallet(u,fn){const r=doc(fs,'wallets',u);try{const sn=await getDoc(r),o=sn.exists()?sn.data():{};
+  const next={c:Math.max(0,o.c|0),g:Math.max(0,o.g|0),own:Object.assign({},o.own||{}),n:String(o.n||nameOf(u)).slice(0,14)};if(o.et)next.et=o.et;if(typeof o.gid==='string')next.gid=o.gid;fn(next);next.c=Math.max(0,Math.min(1e7,Math.floor(next.c)));next.ts=serverTimestamp();
+  await setDoc(r,next);W[u]=Object.assign({},next,{ts:null});P[u]=1;renderDetail();renderPlayers();return true}catch(e){fail(e);return false}}
+const amt=()=>Math.max(0,Math.min(100000,Math.floor(+$('camt').value)||0));
+$('cgive').onclick=async()=>{const n=amt();if(await writeWallet(cur,w=>w.c+=n))flash(`Gave ${n} coins to ${nameOf(cur)}.`)};
+$('ctake').onclick=async()=>{const n=amt();if(await writeWallet(cur,w=>w.c-=n))flash(`Took ${n} coins from ${nameOf(cur)}.`)};
+$('cset').onclick=async()=>{const n=amt();if(await writeWallet(cur,w=>w.c=n))flash(`${nameOf(cur)} now has ${n} coins.`)};
+$('iall').onclick=()=>{for(const c of $('ditems').querySelectorAll('input'))c.checked=true};
+$('isave').onclick=async()=>{const own={};for(const c of $('ditems').querySelectorAll('input'))if(c.checked)own[c.value]=true;if(await writeWallet(cur,w=>w.own=own))flash('Wardrobe items saved.')};
+$('ssave').onclick=async()=>{const u=cur,r=doc(fs,'scores',u);try{const sn=await getDoc(r),o=sn.exists()?sn.data():{n:nameOf(u).slice(0,14),t:Date.now()};
+  for(const i of $('dstats').querySelectorAll('input'))o[i.dataset.k]=Math.max(0,Math.min(100000,Math.floor(+i.value)||0));if(o.w>o.g)o.g=o.w;if(typeof o.n!=='string')o.n='Player';o.ts=serverTimestamp();
+  await setDoc(r,o);S[u]=o;P[u]=1;renderDetail();renderPlayers();flash('Stats saved. The leaderboard updates for everyone.')}catch(e){fail(e)}};
+$('sdel').onclick=async()=>{const u=cur;if(!confirm(`Remove ${nameOf(u)} from the leaderboard? Their wins and trophies are deleted. This can't be undone.`))return;try{await deleteDoc(doc(fs,'scores',u));delete S[u];renderDetail();renderPlayers();flash('Removed from the leaderboard.')}catch(e){fail(e)}};
+
+/* ---- bans: written to Firestore (leaderboard, coins) and the Realtime Database (live games) ---- */
+async function banUser(u,len,why,n){if(!u)return;const until=len==='perm'?PERM:Date.now()+(+len);why=String(why||'').slice(0,200);n=String(n||nameOf(u)).slice(0,20);
+ try{await setDoc(doc(fs,'bans',u),{until:Timestamp.fromMillis(until),why,n,at:serverTimestamp()});await rset(ref(db,'bans/'+u),{until,why});
+  let kicked=0;const snap=await rget(ref(db,'rooms'));const all=snap.val()||{};for(const r in all){const p=(all[r]||{}).p||{};for(const peer in p)if((p[peer]||{})._u===u){await rremove(ref(db,`rooms/${r}/p/${peer}`));kicked++}}
+  B[u]={until:Timestamp.fromMillis(until),why,n};P[u]=1;renderBans();renderPlayers();renderRooms();if(cur)renderDetail();
+  flash(`${n} is banned ${until>=PERM?'permanently':'until '+new Date(until).toLocaleString()}.${kicked?' Removed from their game.':''}`)}catch(e){fail(e)}}
+async function unbanUser(u){try{await deleteDoc(doc(fs,'bans',u));await rremove(ref(db,'bans/'+u));delete B[u];renderBans();renderPlayers();renderRooms();if(cur)renderDetail();flash(`${nameOf(u)} is unbanned.`)}catch(e){fail(e)}}
+$('bdo').onclick=()=>{const len=$('blen').value;if(len==='perm'&&!confirm(`Ban ${nameOf(cur)} permanently?`))return;banUser(cur,len,$('bwhy').value.trim())};
+$('bundo').onclick=()=>unbanUser(cur);
+$('msend').onclick=async()=>{const m=$('mtxt').value.trim().slice(0,300);if(!m)return;try{await setDoc(doc(fs,'inbox',cur),{msg:m,at:serverTimestamp()});$('mtxt').value='';flash('Message sent.')}catch(e){fail(e)}};
+
+/* ---- tabs ---- */
+function showTab(t){showTab.cur=t;for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-selected',String(b.dataset.tab===t));for(const s of ['players','rooms','reports','bans','admins'])$('t-'+s).hidden=s!==t;if(t==='admins')loadAdmins()}
+for(const b of document.querySelectorAll('.tabs button'))b.onclick=()=>showTab(b.dataset.tab);
+$('q').oninput=renderPlayers;$('reload').onclick=loadAll;
+</script>
+</body>
+</html>
