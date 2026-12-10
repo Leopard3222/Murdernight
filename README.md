@@ -3,8 +3,6 @@
 A cozy-creepy pixel-art murder mystery you play in your browser. Find the murderer among the dinner guests before they find you, with friends online or against bots.
 
 
-**I recommend downloading the RAW file instead of the link:o)**
-
 **Play:** https://leopard3222.github.io/Murdernight/
 
 Up to 12 players gather in a stormy castle, a snowed-in ski lodge, a pirate ship, a carnival, a space station, a night train or a museum, and one of them is secretly the murderer. Guests explore, finish tasks and watch each other. When a body is found or the bell rings, everyone meets at the dinner table to argue, accuse and vote someone out. The murderer kills in the shadows, cuts the lights, crawls through vents and lies through every meeting.
