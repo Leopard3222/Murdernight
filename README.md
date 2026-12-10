@@ -21,9 +21,9 @@ No download or account needed. Play online with friends using a room code, or pr
 
 | Character | Ability |
 |---|---|
-| **Detective** | Inspect a guest to see if they have blood on their hands. Also carries a revolver with one bullet: shoot the murderer and they're gone, shoot an innocent and you die instead. |
+| **Detective** | Inspect a guest to see if they have blood on their hands. Also carries a revolver with one bullet: shoot the murderer, and they're gone; shoot an innocent, and you die instead. |
 | **Doctor** | Shield a guest (or yourself) from one attack for 30 seconds. |
-| **Medium** | Sees ghosts and hears their whispers. A séance reveals every body for 10 seconds. |
+| **Medium** | See ghosts and hear their whispers. A séance reveals every body for 10 seconds. |
 | **Scout** | Sprint at double speed for 5 seconds, to escape or to chase. |
 | **Engineer** | Sees farther in the dark and can flip the breaker to bring the lights back. |
 | **Butler** | Rings the dinner bell to call a meeting from anywhere, once per game. |
@@ -77,6 +77,7 @@ Sign in with Google to save your progress. Your wins go on the **monthly** and *
 ## Smart bots
 
 Not enough friends online? Fill the room with bots. They walk the map, do tasks, report bodies, accuse each other and **chat like real players**, reacting to what's said and what they've seen. They even lie when they're the murderer. You can choose Easy, Normal or Hard bots.
+-Bots won't ALWAYS give you the answer you expect.
 
 ## Fair play
 
@@ -116,6 +117,8 @@ On phones and tablets you get an on-screen joystick and buttons instead. The gam
 
 Murscape is a single `index.html` file with no game engine, made with HTML, CSS and JavaScript, and everything drawn on a canvas.
 Made with Claude.
+
+The game is inspired by Stardew Valley, Roblox Murder Mystery 2, Among Us, and Murder Mystery Board Game.
 
 
 **Collaborators- https://github.com/kintzx**
