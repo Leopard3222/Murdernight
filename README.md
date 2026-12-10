@@ -122,6 +122,8 @@ Murscape is a single `index.html` file with no game engine, made with HTML, CSS 
 - **Security:** server-side Firebase Security Rules check every result, coin and purchase
 - **Hosting:** GitHub Pages
 
-- **Collaborators: https://github.com/kintzx**
+ 
+**Collaborators: https://github.com/kintzx**
 
-[Privacy policy](https://leopard3222.github.io/Murscape/privacy.html) · Made with Claude.
+
+Made with Claude.
