@@ -117,3 +117,6 @@ Murscape is a single `index.html` file with no game engine, made with HTML, CSS 
 
 
 **Made with Claude.**
+
+
+**Collaborator- https://github.com/kintzx**
