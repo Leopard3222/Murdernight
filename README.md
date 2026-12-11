@@ -8,7 +8,7 @@ No download or account needed. Play online with friends using a room code, or pr
 
 ---
 
-## How a game works
+## How the game works
 
 1. **You're invited.** Every round opens with a short story everyone sees together: a mysterious package at your door, a strange text message, a letter or a voicemail with a location.
 2. **Pick your character.** Choose a role with a special ability, dress them up in the wardrobe, and vote for the map.
